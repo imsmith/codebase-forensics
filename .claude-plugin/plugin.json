@@ -1,0 +1,5 @@
+{
+  "name": "codebase-forensics",
+  "description": "Forensic codebase analysis for inherited, undocumented, or post-acquisition codebases. Dispatches parallel agents for architecture, security, data processing, usability, and quality analysis, then synthesizes a unified technical report.",
+  "version": "0.1.0"
+}
